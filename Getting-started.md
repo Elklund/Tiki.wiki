@@ -13,6 +13,6 @@ Here you can see two spaces. One for your real phone number and one for the pass
 
 **layer.py** ``allowedPersons=['ALLOWEDNUMBER 1','ALLOWEDNUMBER 2'] #Filter the senders numbers ap = set(allowedPersons)``
 
-In layer.py you can filter numbers.So, If your number doesn't stay in the filter section. The bot won't answer you. So write your number in the spaces.
+In layer.py you can filter numbers. So, If your number doesn't stay in the filter section. The bot won't answer you. So write your number in the spaces.
 
 _**Congratulations! Now you can use the bot.**_

@@ -3,7 +3,7 @@
 At first, you have to install the yowsup Client. You can find instructions [here](https://github.com/tgalal/yowsup)
 ### Setup the bot
 
-Now you have to copy [layer.py](https://raw.githubusercontent.com/Elklund/Tiki/master/layer.py)and [run.py](https://raw.githubusercontent.com/Elklund/Tiki/master/run.py)and place them into the yowsup-folder
+Now you have to copy [layer.py](https://raw.githubusercontent.com/Elklund/Tiki/master/layer.py) and [run.py](https://raw.githubusercontent.com/Elklund/Tiki/master/run.py) and place them into the yowsup-folder
 
 **run.py** ``CREDENTIALS = ("phone number", "password")``
 
